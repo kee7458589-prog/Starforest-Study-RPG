@@ -1,0 +1,20 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>별숲 모험일지 · 용사와 루미</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header class="top"><button id="brand" onclick="render(0)">✦ 별숲 모험일지</button><div class="flex"><b id="coins"></b><button class="more" onclick="openMenu()" aria-label="전체 메뉴">☰</button></div></header>
+<div id="town">
+<section id="scene">
+<canvas id="sky" width="400" height="133" hidden></canvas>
+<canvas id="field" width="400" height="194" tabindex="0" aria-label="마을 이동. 방향키 또는 WASD로 걷고, 가까운 장소는 스페이스 키로 열기"></canvas>
+<button id="loc" onclick="mapView()"></button>
+<button id="daughter" onclick="family()"></button>
+<button id="action" hidden></button>
+</section>
+<div id="controls"><button id="packBtn" onclick="pack()" title="인벤토리 (I)"></button><span>방향키 이동 · I 가방</span><button onclick="helpTown()">조작법</button></div>
+</div>
+<nav id="tabs"></nav>
+<div id="page"></div>
+</main>
+<dialog id="modal"></dialog>
+<script src="questions.js"></script><script src="art.js"></script><script src="adventure.js"></script><script src="treasure.js"></script><script src="study.js"></script><script src="dungeon.js"></script><script src="training.js"></script><script src="chat.js"></script><script src="town.js"></script><script src="skybank.js"></script><script src="observatory.js"></script><script src="raid.js"></script><script src="game.js"></script>
+</html>
